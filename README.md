@@ -1,2 +1,2 @@
 # CODSOFT_chatbot
-intership_1
+Initial chatbot code and README added
